@@ -56,6 +56,7 @@ abbr Unsinged Unsigned
 abbr unsinged unsigned
 abbr unsued unused
 abbr vecotr vector
+abbr äinclude #include
 iabbr qa 'a
 iabbr qb 'b
 iabbr qq '_
