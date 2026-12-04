@@ -16,6 +16,7 @@ abbr eqq &'_
 abbr firend friend
 abbr Flase False
 abbr flase false
+abbr imclude include
 abbr improt import
 abbr inlcude include
 abbr intput input
