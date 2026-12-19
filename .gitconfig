@@ -30,3 +30,6 @@
     light = true
     line-numbers = true
     navigate = true
+    line-numbers-minus-style = 88
+    line-numbers-plus-style = 28
+    line-numbers-zero-style = "#444444"
